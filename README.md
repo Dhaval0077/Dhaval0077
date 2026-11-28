@@ -26,7 +26,7 @@
 <tr>
 <td width="50%" valign="top">
 
-###  About Me
+###  About Myself
 
 I build **practical systems** that connect the digital and physical worlds.
 
