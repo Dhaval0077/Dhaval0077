@@ -79,7 +79,7 @@ export default Developer;
 <tr>
 <td align="center">
   <img src="https://skillicons.dev/icons?i=python,opencv" /><br>
-  LLMs · RAG · OCR · Ollama · Gemini = Claude
+  LLMs · RAG · OCR · Ollama · Gemini · Claude
 </td>
 <td align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,python,cpp,c,tailwind" />
