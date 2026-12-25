@@ -73,7 +73,7 @@ export default Developer;
 <tr>
 <th> AI / Computer Vision</th>
 <th> Languages</th>
-<th> Internet of Things & Embedded</th>
+<th> IoT & Embedded</th>
 <th> Backend & DevOps</th>
 </tr>
 <tr>
