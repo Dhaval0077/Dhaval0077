@@ -109,7 +109,7 @@ export default Developer;
 
 <h3 align="center"> JA</h3>
 
-**AI-powered automated job-hunting platform**
+**AI-powered automated job-hunting platform(updated JA-v2.0)**
 
 Discovers, normalizes, deduplicates and scores job opportunities, then assists with CV tailoring and application content. Reports via Excel and Telegram, on a scheduled pipeline.
 
